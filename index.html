@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ট্রেড লাইসেন্স এর প্রমাণন যাচাই</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Hind Siliguri',sans-serif;
+}
+
+body{
+background:#eef2f7;
+padding:20px;
+}
+
+.container{
+max-width:650px;
+margin:auto;
+}
+
+.demo{
+background:#ff4444;
+color:#fff;
+padding:10px;
+text-align:center;
+font-weight:bold;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.card{
+background:#fff;
+border-radius:15px;
+padding:25px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+h2{
+text-align:center;
+color:#14325c;
+margin-bottom:20px;
+}
+
+input{
+width:100%;
+padding:14px;
+font-size:18px;
+border:1px solid #ccc;
+border-radius:10px;
+margin-top:15px;
+}
+
+.btn{
+display:flex;
+gap:10px;
+margin-top:20px;
+}
+
+button{
+flex:1;
+padding:13px;
+border:none;
+border-radius:8px;
+font-size:17px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.verify{
+background:#1f6bff;
+color:#fff;
+}
+
+.clear{
+background:#555;
+color:#fff;
+}
+
+.result{
+margin-top:25px;
+border-top:2px solid #eee;
+padding-top:25px;
+display:none;
+}
+
+.row{
+margin:10px 0;
+font-size:18px;
+}
+
+.row span{
+font-weight:bold;
+color:#0d3f82;
+}
+
+.profile{
+text-align:center;
+margin:25px 0;
+}
+
+.profile img{
+width:170px;
+height:170px;
+border-radius:50%;
+border:6px solid #ddd;
+object-fit:cover;
+}
+
+.badge{
+display:inline-block;
+padding:7px 18px;
+background:#19b85f;
+color:#fff;
+border-radius:20px;
+font-weight:bold;
+margin-top:15px;
+}
+
+.footer{
+text-align:center;
+margin-top:30px;
+color:#888;
+font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="demo">
+ট্রেড লাইসেন্স এর প্রমাণন যাচাই
+</div>
+
+<div class="card">
+
+<h2>ট্রেড লাইসেন্স এর প্রমাণন যাচাই</h2>
+
+<input id="license" placeholder="Enter License Number">
+
+<div class="btn">
+
+<button class="verify" onclick="verify()">
+Verify
+</button>
+
+<button class="clear" onclick="location.reload()">
+Clear
+</button>
+
+</div>
+
+<div class="result" id="result">
+
+<h2>Verification Details</h2>
+
+<div class="row">
+License No :
+<span>2526601047900</span>
+</div>
+
+<div class="row">
+License Type :
+<span>Renew</span>
+</div>
+
+<div class="row">
+ব্যবসার নাম:
+<span>হোসনেয়ারা মেডিকেল হল</span>
+</div>
+
+<div class="row">
+ব্যবসা আরম্ভের তারিখ:
+<span>১২/০৭/২০২২</span>
+</div>
+
+<div class="row">
+ব্যবসার প্রকৃতি:
+<span>একক</span>
+</div>
+
+<div class="profile">
+
+<img src="YOUR_IMAGE_URL_HERE">
+
+</div>
+
+<div class="row">
+পদবী:
+<span>স্বত্বাধিকারী/মালিক</span>
+</div>
+
+<div class="row">
+নাম:
+<span>মাকসুদা বেগম</span>
+</div>
+
+<div class="row">
+স্বামী:
+<span>জাহিদুল হক
+</span>
+</div>
+
+<div class="row">
+মাতা:
+<span>রাহেনারা বেগম</span>
+</div>
+
+<div class="row">
+ইস্যুর তারিখ:
+<span>০৫/০৭/২০২৬</span>
+</div>
+
+<div class="row">
+মেয়াদ:
+<span>৩০/০৬/২০২৭</span>
+</div>
+
+<center>
+
+<div class="badge">
+APPROVED
+</div>
+
+</center>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+Design •  Official Government Website
+
+</div>
+
+</div>
+
+<script>
+
+function verify(){
+
+let value=document.getElementById("license").value;
+
+if(value=="2526601047900"){
+
+document.getElementById("result").style.display="block";
+
+}else{
+
+alert("License Not Found");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
